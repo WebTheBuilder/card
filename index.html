@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mike Stratmann · Web the Builder</title>
+<meta name="description" content="Mike Stratmann, founder of Web the Builder. Your domain, website and store in one place. WEB, your AI webmaster, does the upkeep.">
+<meta property="og:title" content="Mike Stratmann · Web the Builder">
+<meta property="og:description" content="Your domain, website and store in one place. WEB, your AI webmaster, does the upkeep. Doors open Jan 1.">
+<meta property="og:image" content="https://webthebuilder.github.io/card/w.png">
+<meta name="theme-color" content="#151816">
+<link rel="icon" href="w.png">
+<link rel="apple-touch-icon" href="w.png">
+<style>
+@font-face{font-family:Manrope;src:url(manrope.ttf) format("truetype");font-weight:200 800;font-display:swap}
+:root{--ink:#151816;--panel:#1d211f;--line:#2c312e;--text:#f4f1ea;--muted:#a9ada6;--lime:#c8f542}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ink);color:var(--text);font-family:Manrope,system-ui,sans-serif}
+body{min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,#24302a 0%,var(--ink) 60%)}
+main{max-width:440px;margin:0 auto;padding:28px 20px 48px}
+.top{display:flex;align-items:center;gap:14px}
+.logo{width:64px;height:64px;border-radius:16px;display:block}
+h1{font-size:28px;font-weight:800;margin:0;letter-spacing:-.02em}
+.role{color:var(--muted);font-size:15px;margin:2px 0 0;font-weight:600}
+.pitch{margin:22px 0 4px;font-size:19px;font-weight:700;line-height:1.35}
+.pitch b{color:var(--lime);font-weight:800}
+.sub{color:var(--muted);font-size:15px;margin:6px 0 0;line-height:1.5}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
+a.b,button.b{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:700 16px Manrope,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.b.primary{grid-column:1/-1;background:var(--lime);border-color:var(--lime);color:var(--ink);font-weight:800}
+.b.wide{grid-column:1/-1}
+section{margin:26px 0 0;padding:20px;border:1px solid var(--line);border-radius:18px;background:rgba(29,33,31,.85)}
+h2{font-size:19px;margin:0 0 4px;font-weight:800}
+label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}
+input,textarea{width:100%;border-radius:12px;border:1px solid var(--line);background:#111412;color:var(--text);font:500 16px Manrope,system-ui,sans-serif;padding:13px 14px}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--lime);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:var(--muted);font-size:14px;margin-top:14px}
+.check input{width:20px;height:20px;margin:1px 0 0;flex:none}
+.send{margin-top:16px;width:100%}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+.ok{color:var(--lime);font-weight:700}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.social a{color:var(--text);text-decoration:none;font-weight:700;font-size:14px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:#111412}
+.qr{display:none;text-align:center}
+.qr img{width:100%;max-width:320px;border-radius:16px;background:#fff;padding:10px}
+.show .qr{display:block}
+.me-only{display:none}
+.me .me-only{display:block}
+.me .guest-only{display:none}
+footer{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}
+footer img{width:72px;display:block;margin:0 auto 6px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <img class="logo" src="w.png" alt="Web the Builder logo">
+    <div>
+      <h1>Mike Stratmann</h1>
+      <p class="role">Founder, Web the Builder</p>
+    </div>
+  </div>
+
+  <p class="pitch">Your domain, website and store in one place. <b>WEB</b>, your AI webmaster, does the upkeep.</p>
+  <p class="sub">Tell WEB about your business in plain words and it drafts your site from your own facts. You approve every change. Doors open January 1.</p>
+
+  <div class="btns">
+    <a class="b primary" href="mike.vcf" download="Mike-Stratmann.vcf">Save my contact</a>
+    <a class="b" href="tel:+18446361758">Call</a>
+    <a class="b" href="sms:+18446361758">Text</a>
+    <a class="b wide" href="https://webthebuilder.com">webthebuilder.com</a>
+  </div>
+
+  <section id="lead">
+    <h2 class="guest-only">Want me to follow up?</h2>
+    <h2 class="me-only">Add someone you met</h2>
+    <p class="note guest-only" style="margin-top:2px">Leave your details and I'll reach out. No mailing list, no spam.</p>
+    <form id="f" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <label for="contact">Phone or email</label>
+      <input id="contact" name="contact" autocomplete="email" inputmode="email" required>
+      <label for="business">Business (optional)</label>
+      <input id="business" name="business" autocomplete="organization">
+      <label for="needs">What would help? (optional)</label>
+      <textarea id="needs" name="needs" placeholder="New website, online store, moving off another platform..."></textarea>
+      <label class="check"><input type="checkbox" name="sms_consent" value="yes"> <span>OK to text me about this. Message and data rates may apply. Reply STOP to opt out.</span></label>
+      <button class="b primary send" type="submit">Send</button>
+      <p class="note" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="me-only">
+    <h2>Show my QR</h2>
+    <p class="note" style="margin-top:2px">They scan it and get this page, with the Save contact button and the follow-up form.</p>
+    <div class="btns">
+      <button class="b wide" type="button" id="qrbtn">Show QR code</button>
+      <button class="b wide" type="button" id="share">Share this card</button>
+    </div>
+    <div class="qr" id="qrbox" style="margin-top:14px"><img src="qr.svg" alt="QR code for this card"></div>
+  </section>
+
+  <section>
+    <h2>Follow along</h2>
+    <div class="social">
+      <a href="https://x.com/WebTheBuilder">X</a>
+      <a href="https://www.instagram.com/webthebuilderhq/">Instagram</a>
+      <a href="https://www.tiktok.com/@webthebuilder">TikTok</a>
+      <a href="https://www.youtube.com/@WebtheBuilder">YouTube</a>
+      <a href="https://www.linkedin.com/company/147165617/">LinkedIn</a>
+      <a href="https://www.facebook.com/profile.php?id=61598082802097">Facebook</a>
+    </div>
+  </section>
+
+  <footer>
+    <img src="kristoff.png" alt="Kristoff, the WEB mascot">
+    Web the Builder · Huntersville, NC
+  </footer>
+</main>
+<script>
+const me = location.hash === '#me';
+if (me) document.body.classList.add('me');
+const f = document.getElementById('f'), msg = document.getElementById('msg');
+f.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const name = f.name.value.trim(), contact = f.contact.value.trim();
+  if (!name || !contact) { msg.textContent = 'Please add a name and a phone or email.'; return; }
+  const fd = new FormData(f);
+  fd.set('name', name); fd.set('contact', contact);
+  fd.set('role', me ? 'Digital card: added by Mike in person' : 'Digital card: filled in by the contact');
+  if (!String(fd.get('needs') || '').trim()) fd.set('needs', 'Met Mike at a networking event (digital card).');
+  const btn = f.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Sending...';
+  try {
+    await fetch('https://webthebuilder.com/api/contact', { method: 'POST', mode: 'no-cors', body: fd });
+    msg.innerHTML = me ? '<span class="ok">Saved to your leads.</span> Add the next one.' : '<span class="ok">Thanks, ' + name.replace(/[<>&]/g, '') + '.</span> I\'ll be in touch soon.';
+    f.reset();
+  } catch (err) {
+    msg.innerHTML = 'That did not go through. Please <a href="sms:+18446361758" style="color:#c8f542">text me</a> instead.';
+  }
+  btn.disabled = false; btn.textContent = 'Send';
+});
+document.getElementById('qrbtn')?.addEventListener('click', () => { document.body.classList.toggle('show'); document.getElementById('qrbox').scrollIntoView({ behavior: 'smooth' }); });
+document.getElementById('share')?.addEventListener('click', async () => {
+  const data = { title: 'Mike Stratmann · Web the Builder', url: 'https://webthebuilder.github.io/card/' };
+  if (navigator.share) { try { await navigator.share(data); } catch (_) {} } else { await navigator.clipboard.writeText(data.url); alert('Link copied'); }
+});
+</script>
+</body>
+</html>
