@@ -17,7 +17,8 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--ink);color:var(--text);font-family:Manrope,system-ui,sans-serif}
 body{min-height:100vh;background:radial-gradient(120% 60% at 50% 0%,#24302a 0%,var(--ink) 60%)}
-main{max-width:440px;margin:0 auto;padding:28px 20px 48px}
+main{max-width:440px;margin:0 auto;padding:28px 20px 48px;display:flex;flex-direction:column}
+.me #qrsec{order:-1;margin:0 0 22px}
 .top{display:flex;align-items:center;gap:14px}
 .logo{width:64px;height:64px;border-radius:16px;display:block}
 h1{font-size:28px;font-weight:800;margin:0;letter-spacing:-.02em}
@@ -91,7 +92,7 @@ footer img{width:72px;display:block;margin:0 auto 6px}
     </form>
   </section>
 
-  <section class="me-only">
+  <section class="me-only" id="qrsec">
     <h2>Show my QR</h2>
     <p class="note" style="margin-top:2px">They scan it and get this page, with the Save contact button and the follow-up form.</p>
     <div class="btns">
@@ -124,7 +125,7 @@ if (me) document.body.classList.add('me');
 const f = document.getElementById('f'), msg = document.getElementById('msg');
 f.addEventListener('submit', async (e) => {
   e.preventDefault();
-  const name = f.name.value.trim(), contact = f.contact.value.trim();
+  const name = f.elements['name'].value.trim(), contact = f.elements['contact'].value.trim();
   if (!name || !contact) { msg.textContent = 'Please add a name and a phone or email.'; return; }
   const fd = new FormData(f);
   fd.set('name', name); fd.set('contact', contact);
